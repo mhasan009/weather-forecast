@@ -1,70 +1,169 @@
-# Getting Started with Create React App
+# 🌤️ Classy Weather App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern **React Weather Application** that allows users to search for any city and view a clean, responsive **7-day weather forecast** using real-time data from the Open-Meteo API.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+👉
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
 
-### `npm test`
+- 🌍 Search weather by city name
+- 📅 7-day weather forecast
+- 🌡️ Min & max temperature display
+- 🌤️ Dynamic weather icons (WMO codes)
+- 🚩 Country flag for selected location
+- ⚡ Fast and free API (Open-Meteo)
+- 💾 Persistent search using **localStorage**
+- 🔄 Built with **React Hooks + Context API**
+- 🚫 No prop drilling (clean state management)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Frontend:** React (Hooks)
+- **State Management:** Context API
+- **API:** Open-Meteo (Geocoding + Forecast)
+- **Styling:** CSS
+- **Storage:** localStorage
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Project Structure
 
-### `npm run eject`
+```
+src/
+│── context/
+│   └── WeatherContext.js
+│
+│── components/
+│   ├── Input.js
+│   ├── Weather.js
+│   └── Day.js
+│
+│── utils/
+│   └── helpers.js
+│
+│── App.js
+│── index.js
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Setup Instructions
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1️⃣ Clone the repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/mhasan009/weather-forecast.git
+cd weather-forecast
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 2️⃣ Install dependencies
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm install
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 3️⃣ Start the development server
 
-### Analyzing the Bundle Size
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+App will run on:
 
-### Making a Progressive Web App
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🧠 How It Works
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+1. User enters a city name
+2. App calls **Geocoding API** → gets latitude & longitude
+3. App calls **Weather API** → fetches forecast data
+4. Data is stored in **Context API**
+5. UI updates automatically
+6. Last searched location is saved in **localStorage**
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🔑 Key Concepts Used
 
-### `npm run build` fails to minify
+- `useState` → state management
+- `useEffect` → lifecycle handling
+- `Context API` → global state
+- Lazy initialization → localStorage optimization
+- Async/await → API calls
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🧪 Example API Used
+
+- Geocoding:
+  `https://geocoding-api.open-meteo.com/v1/search?name=London`
+
+- Weather:
+  `https://api.open-meteo.com/v1/forecast`
+
+---
+
+## 🔮 Future Improvements
+
+- 🔍 Debounced search (better performance)
+- ❌ Error handling UI (invalid location)
+- 📱 Mobile-first responsive UI
+- 🎨 Dark mode support
+- ⚡ React Query for caching
+- 🔐 TypeScript migration
+
+---
+
+## 🐛 Known Issues
+
+- API may return no results for invalid locations
+- No debounce → multiple API calls while typing
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+```bash
+# Create a branch
+git checkout -b feature/your-feature
+
+# Commit changes
+git commit -m "Add your feature"
+
+# Push
+git push origin feature/your-feature
+```
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+- ⭐ Star the repo
+- 🍴 Fork it
+- 🛠️ Contribute
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
